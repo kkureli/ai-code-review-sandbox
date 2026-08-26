@@ -1,10 +1,15 @@
-def get_username(user):
-    return user["profile"]["name"]
+def calculate_discount(price, discount_percent):
+    return price * discount_percent
 
 
-def get_discount(user):
-    if user["is_premium"]:
-        return 20
+def find_user(db, username):
+    query = f"SELECT * FROM users WHERE username = '{username}'"
+    return db.execute(query)
 
-    return 0
-# validator trigger
+
+def get_status(is_active):
+    if is_active:
+        return "active"
+        print("unreachable")
+
+    return "inactive"
