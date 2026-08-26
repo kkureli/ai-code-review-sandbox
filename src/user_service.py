@@ -7,3 +7,4 @@ def get_discount(user):
         return 20
 
     return 0
+# validator trigger
