@@ -1,4 +1,9 @@
 def get_username(user):
     return user["profile"]["name"]
 
-# retrigger
+
+def get_discount(user):
+    if user["is_premium"]:
+        return 20
+
+    return 0
